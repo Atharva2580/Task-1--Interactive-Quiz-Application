@@ -1,0 +1,60 @@
+body {
+    font-family: Arial;
+    background: #f5f5f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.quiz-container {
+    background: white;
+    padding: 30px;
+    width: 450px;
+    max-width: 90vw;
+    border-radius: 10px;
+    box-shadow: 0 0 10px gray;
+}
+
+input[type="text"] {
+    padding: 8px;
+    width: 80%;
+    margin-bottom: 10px;
+}
+
+input[type="radio"] {
+    width: auto;
+    margin: 0 10px 0 0;
+}
+
+button {
+    padding: 10px 15px;
+    background: orange;
+    border: none;
+    color: white;
+    cursor: pointer;
+    border-radius: 5px;
+    margin-top: 15px;
+}
+
+.option {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 12px 0;
+    font-size: 16px;
+    cursor: pointer;
+    text-align: left;
+}
+
+#options {
+    margin: 20px 0;
+    text-align: left;
+}
+
+#result {
+    margin-top: 15px;
+    font-size: 18px;
+    font-weight: bold;
+}

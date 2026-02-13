@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Interactive Quiz App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="quiz-container">
+    <h1>Quiz Application</h1>
+    <div id="nameBox">
+        <input type="text" id="username" placeholder="Enter your name">
+        <button onclick="startQuiz()">Start Quiz</button>
+    </div>
+    <div id="quizBox" style="display:none;">
+        <h3 id="question"></h3>
+        <div id="options"></div>
+        <button id="nextBtn">Next</button>
+        <h2 id="result"></h2>
+    </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
+
